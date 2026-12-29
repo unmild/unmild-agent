@@ -1,81 +1,106 @@
-document.documentElement.classList.add('js');
 (() => {
-  const year = document.getElementById('year');
-  if (year) year.textContent = String(new Date().getFullYear());
+  'use strict';
 
-  // Nav — supports both #nav-links (store pattern) and .nav-mobile fallback
-  const toggle = document.getElementById('navToggle');
-  const links = document.getElementById('nav-links');
-  const mobile = document.querySelector('.nav-mobile');
-  const menuTarget = links || mobile;
-  if (toggle && menuTarget) {
-    const labelOpen = 'Close —';
-    const labelClosed = 'Menu +';
-    function closeMenu(returnFocus = false) {
-      menuTarget.classList.remove('is-open');
-      if (links) links.classList.remove('is-open');
-      if (mobile) mobile.classList.remove('is-open');
-      toggle.setAttribute('aria-expanded', 'false');
-      toggle.textContent = labelClosed;
-      if (returnFocus) toggle.focus();
+  const compactLayout = window.matchMedia('(max-width: 850px)');
+  const ordinaryClick = (event) => event.button === 0 && !event.altKey &&
+    !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.defaultPrevented;
+
+  const header = document.querySelector('.site-header');
+  const menu = document.querySelector('.menu-toggle');
+  const navigation = document.getElementById('site-navigation');
+
+  if (header && menu && navigation) {
+    function setMenu(open) {
+      navigation.classList.toggle('is-open', open);
+      menu.setAttribute('aria-expanded', String(open));
     }
-    function isOpen() { return menuTarget.classList.contains('is-open'); }
-    toggle.addEventListener('click', () => {
-      const open = !isOpen();
-      menuTarget.classList.toggle('is-open', open);
-      if (links) links.classList.toggle('is-open', open);
-      if (mobile) mobile.classList.toggle('is-open', open);
-      toggle.setAttribute('aria-expanded', String(open));
-      toggle.textContent = open ? labelOpen : labelClosed;
+    const menuIsOpen = () => menu.getAttribute('aria-expanded') === 'true';
+
+    menu.addEventListener('click', () => setMenu(!menuIsOpen()));
+    header.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !menuIsOpen()) return;
+      event.preventDefault();
+      setMenu(false);
+      menu.focus();
     });
-    if (links) links.addEventListener('click', (e) => { if (e.target.closest('a')) closeMenu(); });
-    if (mobile) mobile.addEventListener('click', (e) => { if (e.target.closest('a')) closeMenu(); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && isOpen()) closeMenu(true); });
-    document.addEventListener('click', (e) => { if (!e.target.closest('.site-header') && isOpen()) closeMenu(); });
-    window.matchMedia('(min-width: 721px)').addEventListener('change', () => closeMenu());
+    header.addEventListener('focusout', (event) => {
+      if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
+    });
+    document.addEventListener('click', (event) => {
+      if (!header.contains(event.target) && menuIsOpen()) setMenu(false);
+    });
+    navigation.addEventListener('click', (event) => {
+      if (!ordinaryClick(event) || !event.target.closest('a') || !menuIsOpen()) return;
+      setMenu(false);
+    });
+    compactLayout.addEventListener('change', () => setMenu(false));
+    header.classList.add('menu-ready');
+    menu.hidden = false;
   }
 
-  // FAQ accordion — single-open, keyboard friendly
-  document.querySelectorAll('.faq details').forEach((d) => {
-    d.addEventListener('toggle', () => {
-      if (d.open) {
-        document.querySelectorAll('.faq details').forEach((o) => { if (o !== d) o.open = false; });
-      }
-    });
-  });
+  const explorer = document.querySelector('[data-explorer]');
+  const rail = explorer?.querySelector('[data-rail]');
 
-  // Lightbox for masonry/gallery
-  const lb = document.getElementById('lightbox');
-  const lbImg = document.getElementById('lightboxImg');
-  const lbClose = document.getElementById('lightboxClose');
-  if (lb && lbImg) {
-    function openLightbox(src, alt) {
-      lbImg.src = src;
-      lbImg.alt = alt || '';
-      lb.classList.add('is-open');
-      lb.setAttribute('aria-hidden', 'false');
-      document.body.style.overflow = 'hidden';
-      if (lbClose) lbClose.focus();
-    }
-    function closeLightbox() {
-      lb.classList.remove('is-open');
-      lb.setAttribute('aria-hidden', 'true');
-      lbImg.removeAttribute('src');
-      document.body.style.overflow = '';
-    }
-    document.addEventListener('click', (e) => {
-      const btn = e.target.closest('[data-lightbox]');
-      if (btn) {
-        const img = btn.querySelector('img');
-        if (img) openLightbox(img.currentSrc || img.src, img.alt);
+  if (rail) {
+    const tabs = Array.from(rail.querySelectorAll('.feature-tab'));
+    const panels = tabs.map((tab) => document.getElementById(tab.hash.slice(1)));
+
+    if (tabs.length && panels.every((panel) => panel && explorer.contains(panel))) {
+      function activate(index) {
+        tabs.forEach((tab, position) => {
+          const selected = position === index;
+          tab.setAttribute('aria-selected', String(selected));
+          tab.tabIndex = selected ? 0 : -1;
+          panels[position].hidden = !selected;
+        });
       }
-    });
-    if (lbClose) lbClose.addEventListener('click', closeLightbox);
-    lb.addEventListener('click', (e) => { if (e.target === lb) closeLightbox(); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && lb.classList.contains('is-open')) closeLightbox(); });
+      const panelFromHash = () => panels.findIndex((panel) => '#' + panel.id === location.hash);
+      function setOrientation() {
+        rail.setAttribute('aria-orientation', compactLayout.matches ? 'horizontal' : 'vertical');
+      }
+
+      tabs.forEach((tab, index) => {
+        const panel = panels[index];
+        tab.setAttribute('role', 'tab');
+        tab.setAttribute('aria-controls', panel.id);
+        panel.setAttribute('role', 'tabpanel');
+        panel.setAttribute('aria-labelledby', tab.id);
+        panel.tabIndex = 0;
+        tab.addEventListener('click', (event) => {
+          if (!ordinaryClick(event)) return;
+          event.preventDefault();
+          activate(index);
+        });
+        tab.addEventListener('keydown', (event) => {
+          if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+          const next = compactLayout.matches ? 'ArrowRight' : 'ArrowDown';
+          const previous = compactLayout.matches ? 'ArrowLeft' : 'ArrowUp';
+          let target = index;
+          if (event.key === next) target = (index + 1) % tabs.length;
+          else if (event.key === previous) target = (index + tabs.length - 1) % tabs.length;
+          else if (event.key === 'Home') target = 0;
+          else if (event.key === 'End') target = tabs.length - 1;
+          else if (event.key !== ' ' && event.key !== 'Enter') return;
+          event.preventDefault();
+          activate(target);
+          tabs[target].focus();
+        });
+      });
+
+      rail.setAttribute('role', 'tablist');
+      setOrientation();
+      compactLayout.addEventListener('change', setOrientation);
+      activate(Math.max(panelFromHash(), 0));
+      explorer.classList.add('interactive');
+
+      window.addEventListener('hashchange', () => {
+        const index = panelFromHash();
+        if (index < 0) return;
+        const wasHidden = panels[index].hidden;
+        activate(index);
+        if (wasHidden) panels[index].scrollIntoView({ block: 'start' });
+      });
+    }
   }
 
-  // Respect reduced motion for any JS-driven scroll
-  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (prefersReduced) document.documentElement.style.scrollBehavior = 'auto';
 })();

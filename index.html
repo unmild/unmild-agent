@@ -1,460 +1,87 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" id="top">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unmild Agent</title>
-<meta name="description" content="Unmild Agent is a native Windows app from Microsoft Store. Bring your own API key, give it a folder, and watch it read, write, run and ship — with permissions you control and memory that persists.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="icon" href="assets/images/welcome.png">
-<meta property="og:title" content="Unmild Agent — Native Windows agent">
-<meta property="og:description" content="BYOK native Windows agent. Filesystem, terminal and browser tools scoped to your project folder.">
-<meta property="og:type" content="website">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f2ec">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index, follow">
+  <title>Unmild Agent | A helping hand for your PC</title>
+  <meta name="description" content="A helping hand for your PC. Unmild Agent works with files, commands, browser pages and Windows apps, with your choice of model and permissions.">
+  <link rel="canonical" href="https://agent.unmild.in/">
+  <link rel="icon" href="assets/brand/agent-symbol.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/brand/agent-180.png">
+  <link rel="stylesheet" href="css/style.css">
+  <meta property="og:site_name" content="Unmild Agent">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Unmild Agent | A helping hand for your PC">
+  <meta property="og:description" content="Work with files, commands, browser pages and Windows apps. Choose your model. Set your permissions. Get to work.">
+  <meta property="og:url" content="https://agent.unmild.in/">
+  <meta property="og:image" content="https://agent.unmild.in/assets/brand/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Unmild Agent. Your work. A helping hand. An original green helper symbol on a cream background.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="js/main.js" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Unmild Agent","url":"https://agent.unmild.in/","operatingSystem":"Windows","applicationCategory":"DeveloperApplication","description":"Windows desktop agent with a terminal, an embedded browser, desktop controls and a local version-control integration.","downloadUrl":"https://apps.microsoft.com/detail/9p3rxl6ld5f1","publisher":{"@type":"Organization","name":"Unmild","url":"https://unmild.in/"},"image":"https://agent.unmild.in/assets/brand/social.png"}</script>
 </head>
-<body>
-<a href="#main" class="skip-link">Skip to content</a>
-<header class="site-header">
-  <div class="container nav-inner">
-    <a href="index.html" class="brand" aria-label="Unmild Agent home">
-      <span class="brand-mark" aria-hidden="true">UA</span>
-      <span>Unmild Agent <small>by UNMILD</small></span>
-      <span class="brand-note">Native Windows · BYOK · For <a href="https://unmild.store" target="_blank" rel="noopener">unmild.store</a></span>
-    </a>
-    <nav class="nav-links" id="nav-links" aria-label="Primary">
-      <a href="#capabilities">Capabilities</a>
-      <a href="#architecture">Architecture</a>
-      <a href="#how-it-works">How to use</a>
-      <a href="#specs">Specs</a>
-      <a href="#faq">FAQ</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-    </nav>
-    <div class="header-actions">
-      <a href="https://unmild.store" target="_blank" rel="noopener" class="hide-mobile muted" style="font-size:13px;text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px">unmild.store ↗</a>
-      <a href="https://apps.microsoft.com/detail/9P3RXL6LD5F1?hl=en-in&gl=IN&ocid=pdpshare" target="_blank" rel="noopener" class="btn btn-primary">Get on Store <span class="arrow">↗</span></a>
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav-links">Menu +</button>
-    </div>
-  </div>
-  <div class="nav-mobile" aria-hidden="true">
-    <div class="container">
-      <a href="#capabilities">Capabilities</a>
-      <a href="#architecture">Architecture</a>
-      <a href="#how-it-works">How to use</a>
-      <a href="#specs">Specs</a>
-      <a href="#faq">FAQ</a>
-      <a href="#support">Support</a>
-      <a href="privacy.html">Privacy policy</a>
-      <a href="terms.html">Terms of use</a>
-      <a href="https://unmild.store" target="_blank" rel="noopener">unmild.store ↗</a>
-    </div>
-  </div>
-</header>
+<body data-page="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell header-inner"><a class="brand" href="index.html" aria-label="Unmild Agent home"><img src="assets/brand/agent-symbol.svg" width="38" height="38" alt=""><span>Unmild <strong>Agent</strong></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" hidden><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h16M4 16h16"/></svg><span>Menu</span></button><nav class="primary-nav" id="site-navigation" aria-label="Main navigation"><a href="#capabilities">The tools</a><a href="#how-it-works">Get started</a><a href="guide.html">Guide</a><a href="#support">Support</a></nav><a class="button button-header" href="https://apps.microsoft.com/detail/9p3rxl6ld5f1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path stroke="none" fill="currentColor" d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z"/></svg><span>Get the app</span><svg class="icon external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div></header>
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow hero-kicker"><span class="status-dot" aria-hidden="true"></span> Unmild Agent for Windows</p>
+        <h1 id="hero-heading">Your work.<br> <em>A helping hand.</em></h1>
+        <p class="hero-description">Meet Unmild Agent. Give it a goal, and put it to work across your files, terminal, browser and Windows apps.</p>
+        <div class="hero-actions"><a class="button button-primary" href="https://apps.microsoft.com/detail/9p3rxl6ld5f1"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4 4h7v7H4zm9 0h7v7h-7zM4 13h7v7H4zm9 0h7v7h-7z"/></svg><span>Get it on Microsoft Store</span><svg class="icon external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a><a class="text-link" href="#capabilities">Meet the tools <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></a></div>
+        <p class="hero-meta">Windows x64 <span aria-hidden="true"></span> Your model <span aria-hidden="true"></span> Your permissions</p>
+      </div>
+      <div class="hero-visual">
+        <img class="helper-art" src="assets/brand/agent-helper.svg" width="640" height="560" alt="A friendly green helper holding a project folder and raising a hand" fetchpriority="high">
+        <p class="hero-art-caption"><span aria-hidden="true"></span>Ready when you are.</p>
+      </div>
+    </section>
+    <div class="shell principles" role="group" aria-label="At a glance"><p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg>Work on your PC</p><p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s7-3.5 7-9V5l-7-3-7 3v8c0 5.5 7 9 7 9Z"/><path d="m9 12 2 2 4-4"/></svg>Set the permissions</p><p><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 7 9-5 9 5-9 5-9-5Zm0 5 9 5 9-5M3 17l9 5 9-5"/></svg>Keep project history with Smriti</p></div>
+    <section class="page-section workspace" id="capabilities"><div class="shell">
+      <span class="legacy-anchor" id="projects" aria-hidden="true"></span><span class="legacy-anchor" id="gallery" aria-hidden="true"></span><span class="legacy-anchor" id="masonry" aria-hidden="true"></span>
+      <header class="section-heading" id="architecture"><div><p class="eyebrow section-kicker"><span>01</span> THE TOOLS</p><h2>From the first edit<br> to the final check.</h2></div><p>One place to make a change, see what happened, and decide what comes next.</p></header>
+      <div class="feature-explorer" data-explorer>
+        <nav class="feature-rail" aria-label="Workspace tools" data-rail>
+          <a class="feature-tab" id="tool-terminal" href="#workspace-terminal"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg><span><strong>Terminal</strong><small>Run commands</small></span><svg class="icon tab-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <a class="feature-tab" id="tool-browser" href="#workspace-browser"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-14-2.5h.1m3-.01h.1"/></svg><span><strong>Browser</strong><small>Work on web pages</small></span><svg class="icon tab-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <a class="feature-tab" id="tool-computer" href="#workspace-computer"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8"/></svg><span><strong>Computer</strong><small>Use Windows apps</small></span><svg class="icon tab-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+          <a class="feature-tab" id="tool-smriti" href="#workspace-smriti"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="6" cy="18" r="2"/><path d="M6 8v8m0-2c2.8-4 10.5-1.5 12-4"/></svg><span><strong>Smriti</strong><small>Keep checkpoints</small></span><svg class="icon tab-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </nav>
+        <div class="feature-panels">
+          <section class="feature-panel feature-terminal" id="workspace-terminal"><div class="feature-copy"><p class="eyebrow">Terminal</p><h3>Make the change. Check the work.</h3><p>Read and edit files, run project commands, and follow the output through to the next step.</p><a href="guide.html#first-task" class="text-link">Run your first task <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div><div class="demo-window terminal-demo"><div class="demo-bar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 9 3 3-3 3m6 0h4"/></svg><span>PowerShell</span><span class="demo-tag">Example</span></div><div class="terminal-body"><samp><span class="terminal-muted">PS C:\Projects\field-notes&gt;</span><br><b>npm test</b><br><br><span class="terminal-ok">✓ saves a draft</span><br><span class="terminal-ok">✓ restores it on reload</span><br><br><span class="terminal-muted">2 tests passed</span></samp></div></div></section>
+          <section class="feature-panel feature-browser" id="workspace-browser"><div class="feature-copy"><p class="eyebrow">Browser</p><h3>Work with the page in front of you.</h3><p>Open pages, work with forms, and inspect a local preview in Agent’s built-in browser.</p><a href="guide.html#browser" class="text-link">Set up Browser <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div><div class="demo-window browser-demo"><div class="demo-bar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-14-2.5h.1m3-.01h.1"/></svg><span>Local preview</span><span class="demo-tag">Example</span></div><div class="browser-address"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg> <samp>field-notes/index.html</samp></div><div class="browser-page"><strong>Field notes</strong><div class="browser-lines" aria-hidden="true"><i></i><i></i><i></i></div></div></div></section>
+          <section class="feature-panel feature-computer" id="workspace-computer"><div class="feature-copy"><p class="eyebrow">Computer</p><h3>A desktop for the task.</h3><p>Let compatible apps run on a separate desktop while you keep working. Shared desktop gives Agent access to your current windows.</p><a href="guide.html#computer" class="text-link">Set up Computer <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div><div class="demo-window computer-demo"><div class="demo-bar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8"/></svg><span>Desktop modes</span></div><div class="mode-demo"><div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg><strong>Separate</strong><small>Apps open on<br>another desktop.</small></div><div><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M12 17v4m-4 0h8"/></svg><strong>Shared</strong><small>Agent uses your<br>current desktop.</small></div></div></div></section>
+          <section class="feature-panel feature-smriti" id="workspace-smriti"><div class="feature-copy"><p class="eyebrow">Smriti</p><h3>Keep a way back.</h3><p>Connect Unmild Smriti to save project checkpoints, restore earlier work, or copy a saved version to another folder.</p><a href="guide.html#smriti" class="text-link">Set up Smriti <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div><div class="demo-window smriti-demo"><div class="demo-bar"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="6" cy="18" r="2"/><path d="M6 8v8m0-2c2.8-4 10.5-1.5 12-4"/></svg><span>Checkpoints</span><span class="demo-tag">Example</span></div><ol class="checkpoint-list"><li><strong>Draft recovery verified</strong><small>Current</small></li><li><strong>Add a local draft</strong></li><li><strong>Before changes</strong></li></ol></div></section>
+        </div>
+      </div>
+      <p class="workspace-aside"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 19c-4 .8-4-2-6-2.5M15 22v-3.4c0-1 .1-1.5-.5-2.1 2.5-.3 5.1-1.2 5.1-5.5 0-1.2-.4-2.2-1.1-3 .1-.3.5-1.5-.1-3.1 0 0-.9-.3-3 1.1a10.4 10.4 0 0 0-6 0c-2.1-1.4-3-1.1-3-1.1-.6 1.6-.2 2.8-.1 3.1-.7.8-1.1 1.8-1.1 3 0 4.3 2.6 5.2 5.1 5.5-.4.4-.6 1-.6 2.1V22"/></svg> <span>Edit a GitHub repository, commit changes and publish to Pages.</span> <a href="guide.html#github">Connect GitHub <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></p>
 
-<main id="main">
-<!-- HERO — asymmetric, editorial, not centered -->
-<section class="hero">
-  <div class="container">
-    <div class="hero-top">
-      <span>Microsoft Store · Paid app · Windows 10/11</span>
-      <span>9P3RXL6LD5F1 · BYOK · 15 screenshots, zero illustration fill</span>
-    </div>
-    <div class="hero-grid">
-      <div>
-        <h1>Software that <em>builds software</em> — directly in your folder.</h1>
+    </div></section>
+    <section class="page-section start" id="how-it-works"><div class="shell start-layout" id="specs">
+      <div><p class="eyebrow section-kicker"><span>02</span> GETTING STARTED</p><h2>Start where<br> your work lives.</h2><p class="start-lede">A folder, a model, and something worth doing.</p><a class="text-link" href="guide.html">Read the setup guide <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div>
+      <ol class="start-steps">
+        <li><span class="step-number" aria-hidden="true">01</span><div><h3>Bring your model.</h3><p>Add a compatible provider and API key. Test the connection, then choose a model.</p></div></li>
+        <li><span class="step-number" aria-hidden="true">02</span><div><h3>Choose the ground rules.</h3><p>Open a local folder or GitHub repository. Decide which tools Agent can use and when it should ask.</p></div></li>
+        <li><span class="step-number" aria-hidden="true">03</span><div><h3>Give it a finish line.</h3><p>Describe the result and how to check it. Read the changes and test output before you ship.</p></div></li>
+      </ol>
+    </div></section>
+    <section class="page-section faq" id="faq"><div class="shell faq-layout" id="compare">
+      <div><p class="eyebrow section-kicker"><span>03</span> GOOD TO KNOW</p><h2>A few things<br> before you begin.</h2></div>
+      <div class="faq-list">
+        <details><summary><span>Which models can I use?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Connect a provider with a compatible Chat Completions or Anthropic Messages endpoint. Pick a model in the composer, or use Automatic to choose across your configured connections. Availability and charges depend on the provider. <a href="guide.html#install">Read about model selection</a>.</p></details>
+        <details><summary><span>What stays on my PC?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Your project files and chat library are stored locally. Model requests can include messages, file content and tool results, and go to the providers you configure. <a href="privacy.html">Read the privacy policy</a>.</p></details>
+        <details><summary><span>Can I keep using my computer?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>Separate desktop runs compatible apps away from your active desktop. It shares your Windows account and files. Shared desktop uses your current windows, where your mouse and keyboard can interrupt Agent.</p></details>
+        <details><summary><span>How much access does Agent have?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></summary><p>You choose the permission mode. Start with Ask first to review actions. Full access and Bypass can reach outside the project folder using your Windows account. <a href="guide.html#permissions">Compare the permission modes</a>.</p></details>
       </div>
-      <div class="hero-intro">
-        <p>Unmild Agent is a native Windows agent. Not a chat wrapper. It opens your project folder, reads and edits files, runs PowerShell, opens the browser to verify — and keeps going until the task is done. You hold the keys and the permissions.</p>
-        <div class="actions">
-          <a href="https://apps.microsoft.com/detail/9P3RXL6LD5F1?hl=en-in&gl=IN&ocid=pdpshare" target="_blank" rel="noopener" class="btn btn-primary">Get it on Microsoft Store <span class="arrow">↗</span></a>
-          <a href="#how-it-works" class="btn btn-ghost">How to use — 30 sec</a>
-        </div>
-        <div class="hero-meta">
-          <span>Multiple configurations</span>
-          <span>Smriti — persistent memory</span>
-          <span>Ask-first · Auto-edit · Full access</span>
-          <span>Tray-persistent</span>
-        </div>
-      </div>
-    </div>
-    <div class="trust" aria-label="At a glance">
-      <div><strong>BYOK, not hosted</strong><span>OpenAI-compatible & Anthropic. You paste base URL + API key, Test Connection hits <code>GET {base}/models</code>.</span></div>
-      <div><strong>Sandboxed autonomy</strong><span>Agent cannot escape your chosen folder via <code>..</code> or absolute paths.</span></div>
-      <div><strong>Effort you control</strong><span>Low 1024 → Max 16384 max_tokens per turn. Stop any time.</span></div>
-      <div><strong>Memory that sticks</strong><span><code>remember</code> notes injected every turn, survive restarts.</span></div>
-    </div>
-    <figure class="wide-shot">
-      <img src="assets/images/welcome.png" alt="Unmild Agent welcome screen — project folder picker and brand mark" width="1280" height="720" loading="eager" fetchpriority="high">
-      <figcaption><span>Welcome — pick a working folder to begin. Native window, 12px radius, maximized start.</span><span>assets/images/welcome.png</span></figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- CAPABILITIES — list, not cards -->
-<section class="section" id="capabilities">
-  <div class="container">
-    <div class="heading">
-      <div class="eyebrow">Capabilities</div>
-      <div>
-        <h2>Everything the agent needs to finish work — <em>inside your folder</em>.</h2>
-        <p>No hosted intelligence. No browser IDE. A native binary that owns the working folder end-to-end and asks before it overreaches — if you tell it to.</p>
-      </div>
-    </div>
-    <div class="cap-list">
-      <div class="cap-row">
-        <div class="cap-num">01 — Loop</div>
-        <div>
-          <h3>Autonomous tool loop</h3>
-          <p>Each turn runs on a background thread. The model calls tools as JSON, the agent executes them locally and loops until the model stops. You watch live status lines and the transcript.</p>
-          <div class="cap-tags"><span>list_dir</span><span>read_file</span><span>write_file</span><span>delete_file</span><span>remember</span><span>run_command</span><span>open_url</span><span>screenshot</span></div>
-        </div>
-        <div class="cap-media"><img src="assets/images/tools.png" alt="Available tools list inside the app" width="520" height="300" loading="lazy"><small>Tools — scoped to project folder · <code>src/tools.rs</code></small></div>
-      </div>
-      <div class="cap-row">
-        <div class="cap-num">02 — Native</div>
-        <div>
-          <h3>Truly native Windows</h3>
-          <p>Built in Rust 2021 with egui 0.28 + eframe/glow. Native file dialogs via <code>rfd 0.14</code>, window chrome via <code>windows-sys 0.60</code>, tray via <code>Shell_NotifyIcon</code>. No Electron.</p>
-          <div class="cap-tags"><span>windows-sys</span><span>Dwm · Shell · Gdi</span><span>rfd</span><span>MSIX auto-update</span></div>
-        </div>
-        <div class="cap-media"><img src="assets/images/access.png" alt="Permission modal asking to approve an edit" width="520" height="300" loading="lazy"><small>Ask-first blocks the agent thread until you allow/deny.</small></div>
-      </div>
-      <div class="cap-row">
-        <div class="cap-num">03 — BYOK</div>
-        <div>
-          <h3>Bring any model — multiple configs</h3>
-          <p>Paste one or many base URLs + API keys. The app probes <code>GET {base}/models</code> via <code>candidate_bases [base, base+/v1]</code>. OpenAI-compatible uses <code>POST {base}/chat/completions</code> + <code>Authorization: Bearer</code>; Anthropic uses <code>POST {base}/messages</code> + <code>x-api-key</code> + <code>anthropic-version: 2023-06-01</code>.</p>
-          <div class="cap-tags"><span>OpenRouter</span><span>AgentRouter</span><span>OpenAI</span><span>Anthropic</span></div>
-        </div>
-        <div class="cap-media"><img src="assets/images/costom_key.png" alt="Configuration screen with base URL and API key fields" width="520" height="300" loading="lazy"><small>Multiple configurations — switch per project.</small></div>
-      </div>
-      <div class="cap-row">
-        <div class="cap-num">04 — Smriti</div>
-        <div>
-          <h3>Smriti — memory that persists</h3>
-          <p><code>remember</code> notes are written per project on disk and injected into the system prompt every turn. Survives model switches, disconnects and restarts. Archive and edit views are built in.</p>
-          <div class="cap-tags"><span>%LOCALAPPDATA%\UnmildAgent</span><span>projects.json</span><span>history-{id}.sqlite</span></div>
-        </div>
-        <div class="cap-media"><img src="assets/images/smriti_change.png" alt="Smriti edit view showing persistent notes" width="520" height="300" loading="lazy"><small>Smriti editor — durable, project-scoped.</small></div>
-      </div>
-      <div class="cap-row">
-        <div class="cap-num">05 — Controls</div>
-        <div>
-          <h3>Permissions & effort, per turn</h3>
-          <p>Three permission modes — <strong>Ask first</strong>, <strong>Auto-edit</strong>, <strong>Full access</strong>. Five effort budgets — Low 1024 / Medium 2048 / High 4096 / Ultra 8192 / Max 16384. Attach files, images (base64) or folders as prompt chips.</p>
-          <div class="cap-tags"><span>Attach</span><span>Model picker</span><span>Effort</span><span>Permissions</span></div>
-        </div>
-        <div class="cap-media"><img src="assets/images/efforts.png" alt="Effort selector showing token budgets" width="520" height="300" loading="lazy"><small>Effort = max_tokens guard. You own the cost.</small></div>
-      </div>
-      <div class="cap-row">
-        <div class="cap-num">06 — Verify</div>
-        <div>
-          <h3>Terminal & browser, built in</h3>
-          <p><code>run_command</code> runs PowerShell in the project folder. <code>open_url</code> opens your default browser and <code>screenshot</code> verifies visually. Sanyojak connectors link external services when you enable them.</p>
-          <div class="cap-tags"><span>PowerShell</span><span>open_url</span><span>screenshot</span><span>Sanyojak</span></div>
-        </div>
-        <div class="cap-media"><img src="assets/images/sanjoyak.png" alt="Sanyojak connectors panel" width="520" height="300" loading="lazy"><small>Sanyojak — connectors, not magic.</small></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ARCHITECTURE — overview only, dark band -->
-<section class="pov" id="architecture">
-  <div class="container">
-    <div class="pov-grid">
-      <div class="eyebrow">Architecture — overview</div>
-      <div>
-        <h2>Local app, remote intelligence. <em>Nothing hidden.</em></h2>
-      </div>
-    </div>
-    <div class="pov-bottom">
-      <p>Unmild Agent keeps it simple: the UI runs locally as a Rust desktop app; the model you configure is the only remote call. Turns are isolated per project, run in parallel on background threads, and drain progress through bounded channels. Files, memory (Smriti) and transcript history stay on disk under <code>%LOCALAPPDATA%\UnmildAgent\</code>. The only network probe before chat is <code>GET {base}/models</code> — everything else happens when you press Send. No hosted back end, no analytics to tune.</p>
-      <div>
-        <p style="color:#9fb0a6;font-size:13px;line-height:1.6">For the full engineering breakdown see <code>ARCHITECTURE.md</code> in the product repo (private). The site shows only the flow, not the internals. Security hinges on local sandbox + rustls, not obscurity.</p>
-        <p style="margin-top:16px"><a href="privacy.html" class="text-link">How data flows → Privacy <span aria-hidden="true">↗</span></a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- HOW TO USE -->
-<section class="section" id="how-it-works">
-  <div class="container">
-    <div class="heading">
-      <div class="eyebrow">How to use</div>
-      <div>
-        <h2>From install to first build in four steps.</h2>
-        <p>Settings → Configuration → paste base URL + API key (multiple) → Test → use. That is the whole setup.</p>
-      </div>
-    </div>
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">01 — Install</div>
-        <h3>Get it from the Store</h3>
-        <p>Open <a href="https://apps.microsoft.com/detail/9P3RXL6LD5F1?hl=en-in&gl=IN&ocid=pdpshare" target="_blank" rel="noopener">Microsoft Store</a>, install Unmild Agent, launch. Create or pick a project folder — the app is sandboxed to that path.</p>
-        <div class="step-code">Store ID: 9P3RXL6LD5F1<br>MSIX · Auto-updates</div>
-      </div>
-      <div class="step">
-        <div class="step-num">02 — Configure</div>
-        <h3>Paste base URL + key</h3>
-        <p>Settings → Configuration → add one or many configs. Paste base URL verbatim and API key, then <strong>Test Connection</strong> — live <code>GET {base}/models</code> check.</p>
-        <div class="step-code">candidate_bases = [base, base+/v1]<br>Supports OpenAI + Anthropic</div>
-      </div>
-      <div class="step">
-        <div class="step-num">03 — Choose</div>
-        <h3>Model, effort, permissions</h3>
-        <p>Picker lists models for your base URL. Set effort (1024–16384) and permissions (Ask-first / Auto-edit / Full). Attach files, images or folders as chips.</p>
-        <div class="step-code">Low 1024 · Max 16384<br>Images → base64</div>
-      </div>
-      <div class="step">
-        <div class="step-num">04 — Build</div>
-        <h3>Send and approve</h3>
-        <p>Send. Watch thinking, status lines and file diffs. Approve if Ask-first blocks. Stop at any boundary. Reply shows time, file changes and token usage. Run multiple projects in parallel.</p>
-        <div class="step-code">Per-project threads<br>Tray-persistent</div>
-      </div>
-    </div>
-    <div class="usage-band">
-      <div>
-        <h3>The path in the app</h3>
-        <ol>
-          <li><strong>Launch</strong> → pick working folder</li>
-          <li><strong>Settings → Configuration</strong> → <strong>+ Add</strong> base URL + API key</li>
-          <li><strong>Test Connection</strong> — must succeed before chat</li>
-          <li><strong>Chat</strong> → choose model / effort / permissions → attach → Send</li>
-        </ol>
-        <p class="muted" style="font-size:13px;margin-top:10px">Tip: keep separate configs for OpenRouter, AgentRouter or self-hosted OpenAI-compatible gateways.</p>
-      </div>
-      <div class="usage-shot">
-        <img src="assets/images/configuration.png" alt="Configuration modal with Test Connection button" width="620" height="380" loading="lazy">
-        <p class="muted" style="font-size:11px;letter-spacing:.04em;text-transform:uppercase;margin-top:10px">Configuration — verbatim base URL, plaintext key stored locally</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- GALLERY — masonry, lightbox -->
-<section class="section" id="gallery">
-  <div class="container">
-    <div class="heading">
-      <div class="eyebrow">In-app gallery</div>
-      <div>
-        <h2>Real screenshots, not mockups.</h2>
-        <p>All images vendored under <code>assets/images</code> — no external deps. Click to enlarge. 15 PNGs, 117–148 kB each.</p>
-      </div>
-    </div>
-    <div class="masonry" id="masonry">
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge welcome screen"><img src="assets/images/welcome.png" alt="Welcome screen" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Welcome</span><span>—</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge configuration"><img src="assets/images/configuration.png" alt="Configuration modal" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Configuration</span><span>Test {base}/models</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge custom chat"><img src="assets/images/costom_chat.png" alt="Custom chat composer" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Composer</span><span>Attach · Model · Effort</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge tools panel"><img src="assets/images/tools.png" alt="Tools panel" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Tools</span><span>Scoped to folder</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge model picker"><img src="assets/images/model.png" alt="Model picker" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Model</span><span>Hundreds via aggregator</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge efforts"><img src="assets/images/efforts.png" alt="Effort levels" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Effort</span><span>1024 → 16384</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge attach"><img src="assets/images/attach.png" alt="Attach chips" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Attach</span><span>Files · Images · Folders</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge access permission"><img src="assets/images/access.png" alt="Permission prompt" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Permissions</span><span>Ask-first</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge custom key"><img src="assets/images/costom_key.png" alt="Custom key config" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Keys</span><span>Multiple configs</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge custom color"><img src="assets/images/costom_color.png" alt="Color customization" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Theming</span><span>Tokens</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge new project"><img src="assets/images/new_project.png" alt="New project dialog" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>New project</span><span>Folder-scoped</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge settings"><img src="assets/images/seetings.png" alt="Settings screen" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Settings</span><span>Configuration entry</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge smriti archive"><img src="assets/images/smriti_achive.png" alt="Smriti archive" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Smriti — archive</span><span>Per-project</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge smriti change"><img src="assets/images/smriti_change.png" alt="Smriti edit" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Smriti — edit</span><span>remember</span></span></button></div>
-      <div class="masonry-item"><button data-lightbox aria-label="Enlarge sanyojak"><img src="assets/images/sanjoyak.png" alt="Sanyojak connectors" width="520" height="340" loading="lazy"><span class="masonry-cap"><span>Sanyojak</span><span>Connectors</span></span></button></div>
-    </div>
-    <noscript><p class="muted" style="font-size:13px;margin-top:12px">Enable JavaScript for the lightbox. Images are in <code>assets/images/</code>.</p></noscript>
-  </div>
-</section>
-
-<!-- SPECS -->
-<section class="section" id="specs">
-  <div class="container">
-    <div class="heading">
-      <div class="eyebrow">Specifications</div>
-      <div>
-        <h2>Hand-written Rust, not a wrapper.</h2>
-      </div>
-    </div>
-    <div class="specs">
-      <div class="specs-head">
-        <h3>What you get</h3>
-        <p>Native frame, DWM rounded corners (12px), system tray persistence, MSIX auto-updates. Segoe UI at runtime, Carlito OFL fallback in <code>assets/fonts</code>.</p>
-        <div style="margin-top:18px;display:grid;gap:10px">
-          <a href="https://apps.microsoft.com/detail/9P3RXL6LD5F1?hl=en-in&gl=IN&ocid=pdpshare" target="_blank" rel="noopener" class="btn btn-primary" style="justify-content:center">Open in Microsoft Store <span class="arrow">↗</span></a>
-          <p class="muted" style="font-size:11px;word-break:break-all">apps.microsoft.com/detail/9P3RXL6LD5F1</p>
-        </div>
-      </div>
-      <table class="spec-table" aria-label="Technical specifications">
-        <tbody>
-          <tr><th>Language & UI</th><td>Rust 2021, egui 0.28, eframe + glow, <code>rfd 0.14</code></td></tr>
-          <tr><th>Networking</th><td><code>ureq 2.10</code> (rustls) + <code>serde_json</code>, no async runtime, retries <code>MAX_SEND_RETRIES 12</code></td></tr>
-          <tr><th>Windows</th><td><code>windows-sys 0.60</code> — Dwm + Shell + Gdi + LibraryLoader</td></tr>
-          <tr><th>Window</th><td>Native frame, maximized start, 12px corner radius, tray-persistent</td></tr>
-          <tr><th>Distribution</th><td>Paid app on Microsoft Store — MSIX, auto-updates</td></tr>
-          <tr><th>Fonts</th><td>Segoe UI at runtime, Carlito OFL fallback in <code>assets/fonts</code></td></tr>
-          <tr><th>Structure</th><td><code>src/app.rs · theme.rs · state.rs · api.rs · tools.rs · ui/*</code></td></tr>
-          <tr><th>Size & window</th><td>~2,800 lines hand-written Rust, golden-ratio viewport</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<!-- COMPARE -->
-<section class="section" id="compare">
-  <div class="container">
-    <div class="heading">
-      <div class="eyebrow">Why local</div>
-      <div>
-        <h2>Own the agent, not a tab.</h2>
-        <p>Cloud IDEs rent you a container. Unmild Agent runs where your files are.</p>
-      </div>
-    </div>
-    <div class="compare">
-      <div class="compare-col">
-        <h3>Unmild Agent</h3>
-        <ul>
-          <li><strong>Native Windows binary</strong> — single exe, starts maximized, tray-persistent</li>
-          <li><strong>Sandboxed to your folder</strong> — cannot escape via <code>..</code> or absolute paths</li>
-          <li><strong>You control effort & permission</strong> per turn</li>
-          <li><strong>Smriti persists</strong> across restarts and model switches</li>
-          <li><strong>Only network is your configured base URL</strong></li>
-        </ul>
-      </div>
-      <div class="compare-col">
-        <h3>Typical web wrapper</h3>
-        <ul>
-          <li>Electron / webview, heavy, slow cold start</li>
-          <li>Closes when you close the window</li>
-          <li>One-size token budget</li>
-          <li>Context lost on refresh</li>
-          <li>Unclear sandbox boundaries</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="section" id="faq">
-  <div class="container">
-    <div class="faq-layout">
-      <div>
-        <div class="eyebrow">FAQ</div>
-        <h2>Direct answers.</h2>
-        <p class="muted" style="margin-top:12px;font-size:14px">Real info from the product, not generic SEO. Also available as FAQPage schema.</p>
-        <p style="margin-top:14px"><a href="https://unmild.store" target="_blank" rel="noopener" class="muted" style="font-size:13px">Support on unmild.store ↗</a></p>
-      </div>
-      <div class="faq">
-        <details open>
-          <summary>What does Unmild Agent cost?</summary>
-          <p>Paid app on Microsoft Store — see the <a href="https://apps.microsoft.com/detail/9P3RXL6LD5F1?hl=en-in&gl=IN&ocid=pdpshare" target="_blank" rel="noopener">Store listing</a> for current price. Model usage is billed separately by your provider. Effort Low/Medium/High/Ultra/Max map to 1024/2048/4096/8192/16384 max_tokens.</p>
-        </details>
-        <details>
-          <summary>How does it work under the hood?</summary>
-          <p>Each turn runs on a background thread. The model is called via <code>ureq</code> (blocking HTTP, rustls). Tool calls return as JSON; the agent executes <code>list_dir/read_file/write_file/delete_file</code> inside the sandbox, posts permission requests via <code>Approver</code> channels if needed, and loops until the model stops. <code>AppState::tick</code> drains channels once per frame.</p>
-        </details>
-        <details>
-          <summary>How is it different from cloud coding agents?</summary>
-          <p>It runs locally and natively — real file access, native dialogs, tray persistence, no browser IDE, no Electron. You keep data in your folder; only calls to your configured base URL leave the device. Trade-off: Windows only, and you supply the model.</p>
-        </details>
-        <details>
-          <summary>How long does a task take?</summary>
-          <p>Seconds for small edits, minutes for multi-file refactors. Effort bounds the reply budget: Low is fastest/cheapest, Max allows deep multi-step loops. Stop any turn; the thread bails at the next boundary.</p>
-        </details>
-        <details>
-          <summary>Who should use it?</summary>
-          <p>Windows developers who want an agent that owns the working folder end-to-end with transparent permissions and durable memory. If you prefer local control over a cloud IDE, this is for you.</p>
-        </details>
-        <details>
-          <summary>What are the limitations?</summary>
-          <p>Windows-only desktop. Sandboxed filesystem — no access outside the working folder. Non-streaming chat completions today. You must provide a valid API key and reachable base URL. <code>Test Connection</code> is the only live probe before chat.</p>
-        </details>
-        <details>
-          <summary>Is my data private?</summary>
-          <p>The app runs locally; file content only leaves inside API calls to the provider you configured. <code>remember</code> notes and history are stored locally per project, not in a cloud. See <a href="privacy.html">Privacy</a>.</p>
-        </details>
-        <details>
-          <summary>Where do I get support?</summary>
-          <p>Visit <a href="https://unmild.store" target="_blank" rel="noopener">unmild.store</a> — home for all Unmild products, docs and support. For the app listing see <a href="https://apps.microsoft.com/detail/9P3RXL6LD5F1?hl=en-in&gl=IN&ocid=pdpshare" target="_blank" rel="noopener">Microsoft Store</a>.</p>
-        </details>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SUPPORT -->
-<section class="section" id="support">
-  <div class="container">
-    <div class="heading">
-      <div class="eyebrow">Support</div>
-      <div>
-        <h2>Help, contact, ownership.</h2>
-        <p>Unmild Agent is a product of <strong>UNMILD</strong>. The site is static on GitHub Pages — no cookies, no analytics.</p>
-      </div>
-    </div>
-    <div class="support-grid">
-      <div class="support-copy">
-        <h3>We keep support simple</h3>
-        <p class="muted" style="margin-top:10px;line-height:1.6">No chat widget, no tracker. If something breaks, tell us where it broke — include your Store version, Windows build, base URL host (not the key) and steps to reproduce.</p>
-        <div class="actions" style="margin-top:18px">
-          <a href="https://unmild.store" target="_blank" rel="noopener" class="btn btn-primary">Visit unmild.store <span class="arrow">↗</span></a>
-          <a href="https://apps.microsoft.com/detail/9P3RXL6LD5F1?hl=en-in&gl=IN&ocid=pdpshare" target="_blank" rel="noopener" class="btn btn-ghost">Microsoft Store</a>
-        </div>
-        <p class="muted" style="font-size:12px;margin-top:16px">GitHub Pages site: <code>~37 kB index · ~24 kB css</code> · Fonts via <code>fonts.googleapis.com</code></p>
-      </div>
-      <div class="support-card">
-        <div class="support-item">
-          <h3>Contact</h3>
-          <p>Owner: <strong>UNMILD</strong>. For privacy or terms matters use the subject <code>[Privacy]</code> via the contact on <a href="https://unmild.store" target="_blank" rel="noopener">unmild.store</a> or the Store listing.</p>
-        </div>
-        <div class="support-item">
-          <h3>Updates</h3>
-          <p>App updates via Microsoft Store MSIX auto-update. Site updates are static — no background sync, no email unless you write us.</p>
-        </div>
-        <div class="support-item">
-          <h3>What to include</h3>
-          <p>Project type, working folder size, permission mode, effort level, model name, and the exact error line from the app toast/log. Never send your API key.</p>
-        </div>
-      </div>
-    </div>
-    <div class="cta">
-      <div>
-        <h2>Get Unmild Agent for Windows.</h2>
-        <p>Paid app on Microsoft Store. One click to install — then launch, set your API key, and go.</p>
-      </div>
-      <a href="https://apps.microsoft.com/detail/9P3RXL6LD5F1?hl=en-in&gl=IN&ocid=pdpshare" target="_blank" rel="noopener" class="btn btn-accent">Get it on Microsoft Store <span class="arrow">↗</span></a>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-top">
-      <div><span class="brand-mark" aria-hidden="true">UA</span> <strong style="letter-spacing:-.04em">Unmild Agent</strong> <span class="muted">by UNMILD</span></div>
-      <nav class="footer-links" aria-label="Footer">
-        <a href="#capabilities">Capabilities</a>
-        <a href="#architecture">Architecture</a>
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="https://unmild.store" target="_blank" rel="noopener">unmild.store ↗</a>
-        <a href="https://apps.microsoft.com/detail/9P3RXL6LD5F1?hl=en-in&gl=IN&ocid=pdpshare" target="_blank" rel="noopener">Store ↗</a>
-      </nav>
-    </div>
-    <div class="footer-word" aria-hidden="true">UNMILD</div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> UNMILD. All rights reserved.</span>
-      <span>Native Windows · BYOK · Built in Rust · No cookies · No analytics</span>
-    </div>
-  </div>
-</footer>
-
-<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
-  <button class="lightbox-close" id="lightboxClose" type="button">Close —</button>
-  <img id="lightboxImg" alt="">
-</div>
-
-<script src="js/main.js" defer></script>
+    </div></section>
+    <section class="support" id="support" aria-labelledby="support-heading"><div class="shell support-inner"><div><p class="eyebrow">Product support</p><h2 id="support-heading">Let’s sort it out.</h2><p>Send your Agent version and the steps that led to the issue. Keep keys and private files out of the message.</p></div><a class="button button-support" href="mailto:support@unmild.in"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Email Unmild</span><svg class="icon external-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div></section>
+  </main>
+  <footer class="site-footer"><div class="shell"><div class="footer-main"><a class="brand" href="index.html" aria-label="Unmild Agent home"><img src="assets/brand/agent-symbol.svg" width="38" height="38" alt=""><span>Unmild <strong>Agent</strong></span></a><nav aria-label="Footer"><a href="guide.html">Guide</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://unmild.in/support.html">Support <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></nav></div><div class="footer-end"><span>© 2026 <a href="https://unmild.in/">Unmild</a></span><a href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 18 18 6M8 6h10v10"/></svg></a></div></div></footer>
 </body>
-</html
+</html>
